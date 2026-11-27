@@ -1,0 +1,219 @@
+/**
+ * GPLink Design System — CSS tokens · v1.1 · light mode
+ * Source of truth: tokens.json (Tokens Studio). Mirrored in tailwind.config.js.
+ * Primitives: --gplink-{palette}-{step}. Semantic: --gplink-color-*, --gplink-font-*,
+ * --gplink-space-*, --gplink-radius-*, --gplink-shadow-*, --gplink-motion-*.
+ * Components should read semantic tokens only.
+ */
+:root {
+  /* Primitive palette */
+  --gplink-white: #FFFFFF;
+  --gplink-navy-50: #F3F7FE;
+  --gplink-navy-100: #E8EEFA;
+  --gplink-navy-200: #CFDBF2;
+  --gplink-navy-300: #ABBEE2;
+  --gplink-navy-400: #7F98C9;
+  --gplink-navy-500: #5975AC;
+  --gplink-navy-600: #3D588E;
+  --gplink-navy-700: #263E6E;
+  --gplink-navy-800: #0F254A;
+  --gplink-navy-900: #0B1B3D;
+  --gplink-navy-950: #040E27;
+  --gplink-clinical-50: #EFF6FF;
+  --gplink-clinical-100: #DBEAFE;
+  --gplink-clinical-200: #BFDBFE;
+  --gplink-clinical-300: #93C5FD;
+  --gplink-clinical-400: #60A5FA;
+  --gplink-clinical-500: #3B82F6;
+  --gplink-clinical-600: #2563EB;
+  --gplink-clinical-700: #00308F;
+  --gplink-clinical-800: #002A7D;
+  --gplink-clinical-900: #00225F;
+  --gplink-orange-50: #FFF7ED;
+  --gplink-orange-100: #FFEDD5;
+  --gplink-orange-200: #FED7AA;
+  --gplink-orange-300: #FDBA74;
+  --gplink-orange-400: #F97316;
+  --gplink-orange-500: #FA541C;
+  --gplink-orange-600: #EA580C;
+  --gplink-orange-700: #C2410C;
+  --gplink-orange-800: #9A3412;
+  --gplink-orange-900: #7C2D12;
+  --gplink-slate-50: #F8FAFC;
+  --gplink-slate-100: #F1F5F9;
+  --gplink-slate-200: #E2E8F0;
+  --gplink-slate-300: #CBD5E1;
+  --gplink-slate-400: #94A3B8;
+  --gplink-slate-500: #64748B;
+  --gplink-slate-600: #475569;
+  --gplink-slate-700: #334155;
+  --gplink-slate-800: #1E293B;
+  --gplink-slate-900: #0F172A;
+  --gplink-slate-950: #020617;
+  --gplink-amber-100: #FEF3C7;
+  --gplink-amber-200: #FDE68A;
+  --gplink-amber-500: #F59E0B;
+  --gplink-amber-800: #92400E;
+  --gplink-emerald-100: #D1FAE5;
+  --gplink-emerald-200: #A7F3D0;
+  --gplink-emerald-500: #10B981;
+  --gplink-emerald-800: #065F46;
+  --gplink-red-100: #FEE2E2;
+  --gplink-red-200: #FECACA;
+  --gplink-red-500: #EF4444;
+  --gplink-red-800: #991B1B;
+  --gplink-red-900: #7F1D1D;
+
+  /* Brand */
+  --gplink-color-brand-navy: var(--gplink-navy-900); /* Deep Navy — headers, high-emphasis text, brand anchors, dark backgrounds */
+  --gplink-color-brand-navy-hover: var(--gplink-navy-800); /* Hover / raised surface on navy */
+  --gplink-color-brand-clinical: var(--gplink-clinical-700); /* Clinical Blue — links, secondary badges, FEV3R teleconsult hand-off */
+  --gplink-color-brand-clinical-hover: var(--gplink-clinical-800); /* Clinical Blue hover */
+  --gplink-color-brand-clinical-active: var(--gplink-clinical-900); /* Clinical Blue pressed */
+
+  /* E-commerce accent (CTA) */
+  --gplink-color-action: var(--gplink-orange-500); /* Primary CTA fill — Add to cart, View details, Checkout */
+  --gplink-color-action-hover: var(--gplink-orange-600); /* Primary CTA hover */
+  --gplink-color-action-active: var(--gplink-orange-700); /* Primary CTA pressed */
+  --gplink-color-action-soft: var(--gplink-orange-50); /* Badge backgrounds, alert highlights */
+  --gplink-color-action-ink: var(--gplink-orange-700); /* Orange text on white or soft (OTC badge, promo copy) */
+  --gplink-color-action-strong: var(--gplink-orange-700); /* AA-strict CTA fill — white label 5.2:1 */
+  --gplink-color-action-on-dark: var(--gplink-orange-400); /* Orange text and icons on navy */
+  --gplink-color-action-danger: var(--gplink-red-800); /* Destructive fill — white label 8.31:1 */
+  --gplink-color-action-danger-hover: var(--gplink-red-900); /* Destructive hover / pressed */
+
+  /* Surfaces */
+  --gplink-color-surface-canvas: var(--gplink-slate-50); /* Page background */
+  --gplink-color-surface-card: var(--gplink-white); /* Cards, modals, sheets */
+  --gplink-color-surface-partner: var(--gplink-clinical-50); /* Doctor / FEV3R partner highlight */
+  --gplink-color-surface-sunken: var(--gplink-slate-100); /* Wells, hovered rows, input fills */
+  --gplink-color-surface-inverse: var(--gplink-navy-900); /* Dark bands, QR frame */
+  --gplink-color-surface-scrim: rgba(11,27,61,0.48); /* Behind dialogs and bottom sheets */
+
+  /* Text */
+  --gplink-color-text-heading: var(--gplink-navy-900); /* Headings, prices */
+  --gplink-color-text-primary: var(--gplink-slate-800); /* Body copy */
+  --gplink-color-text-secondary: var(--gplink-slate-500); /* Supporting copy, units, metadata */
+  --gplink-color-text-muted: var(--gplink-slate-400); /* Disabled and decorative only — not for information (2.6:1) */
+  --gplink-color-text-inverse: var(--gplink-white); /* Text on navy, blue and orange fills */
+  --gplink-color-text-link: var(--gplink-clinical-700); /* Inline links */
+
+  /* Borders */
+  --gplink-color-border: var(--gplink-slate-200); /* Card and divider lines */
+  --gplink-color-border-strong: var(--gplink-slate-300); /* Hovered card outlines, dividers that need weight — not for inputs (1.48:1) */
+  --gplink-color-border-input: var(--gplink-slate-500); /* Inputs, selects, checkboxes, radios — 4.76:1, meets 3:1 for controls */
+  --gplink-color-border-focus: var(--gplink-clinical-700); /* Focus ring */
+  --gplink-color-border-qr: var(--gplink-navy-900); /* QR frame */
+
+  /* Status — warning */
+  --gplink-color-warning: var(--gplink-amber-500); /* Pending · Accepted · Preparing — the pharmacy is working · fills, dots, bars — never text */
+  --gplink-color-warning-soft: var(--gplink-amber-100); /* Badge / banner background */
+  --gplink-color-warning-border: var(--gplink-amber-200); /* Badge / banner border */
+  --gplink-color-warning-ink: var(--gplink-amber-800); /* Text and icons on soft or white */
+  --gplink-color-warning-on: var(--gplink-navy-900); /* Icon on a base fill */
+
+  /* Status — info */
+  --gplink-color-info: var(--gplink-clinical-600); /* Ready for pickup · En route — the patient's move · fills, dots, bars — never text */
+  --gplink-color-info-soft: var(--gplink-clinical-100); /* Badge / banner background */
+  --gplink-color-info-border: var(--gplink-clinical-200); /* Badge / banner border */
+  --gplink-color-info-ink: var(--gplink-clinical-800); /* Text and icons on soft or white */
+  --gplink-color-info-on: var(--gplink-white); /* Icon on a base fill */
+
+  /* Status — success */
+  --gplink-color-success: var(--gplink-emerald-500); /* Dispensed · Delivered — complete · fills, dots, bars — never text */
+  --gplink-color-success-soft: var(--gplink-emerald-100); /* Badge / banner background */
+  --gplink-color-success-border: var(--gplink-emerald-200); /* Badge / banner border */
+  --gplink-color-success-ink: var(--gplink-emerald-800); /* Text and icons on soft or white */
+  --gplink-color-success-on: var(--gplink-navy-900); /* Icon on a base fill */
+
+  /* Status — critical */
+  --gplink-color-critical: var(--gplink-red-500); /* Cancelled · Out of stock — stopped · fills, dots, bars — never text */
+  --gplink-color-critical-soft: var(--gplink-red-100); /* Badge / banner background */
+  --gplink-color-critical-border: var(--gplink-red-200); /* Badge / banner border */
+  --gplink-color-critical-ink: var(--gplink-red-800); /* Text and icons on soft or white */
+  --gplink-color-critical-on: var(--gplink-white); /* Icon on a base fill */
+
+  /* Typography — Plus Jakarta Sans; sizes are fluid between mobile and desktop */
+  --gplink-font-sans: "Plus Jakarta Sans", "Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --gplink-font-weight-regular: 400;
+  --gplink-font-weight-medium: 500;
+  --gplink-font-weight-semibold: 600;
+  --gplink-font-weight-bold: 700;
+  --gplink-font-size-display: clamp(2.25rem, 1.95rem + 1.2vw, 2.75rem); /* 36 → 44px */
+  --gplink-line-height-display: 1.2;
+  --gplink-letter-spacing-display: -0.02em;
+  --gplink-font-size-h1: clamp(1.5rem, 1.375rem + 0.5vw, 1.75rem); /* 24 → 28px */
+  --gplink-line-height-h1: 1.3;
+  --gplink-letter-spacing-h1: -0.015em;
+  --gplink-font-size-h2: clamp(1.125rem, 1.0625rem + 0.25vw, 1.25rem); /* 18 → 20px */
+  --gplink-line-height-h2: 1.4;
+  --gplink-letter-spacing-h2: -0.01em;
+  --gplink-font-size-body: clamp(0.875rem, 0.84375rem + 0.125vw, 0.9375rem); /* 14 → 15px */
+  --gplink-line-height-body: 1.5;
+  --gplink-letter-spacing-body: 0;
+  --gplink-font-size-caption: 0.75rem; /* 12px */
+  --gplink-line-height-caption: 1.4;
+  --gplink-letter-spacing-caption: 0;
+  --gplink-font-size-body-sm: 0.875rem; /* 14px fixed — buttons, compact UI */
+  --gplink-font-size-body-lg: 0.9375rem; /* 15px fixed */
+
+  /* Spacing — 4px base */
+  --gplink-space-1: 4px;
+  --gplink-space-2: 8px;
+  --gplink-space-3: 12px;
+  --gplink-space-4: 16px;
+  --gplink-space-5: 20px;
+  --gplink-space-6: 24px;
+  --gplink-space-8: 32px;
+  --gplink-space-12: 48px;
+  --gplink-space-16: 64px;
+
+  /* Radius */
+  --gplink-radius-sm: 6px;
+  --gplink-radius-md: 10px;
+  --gplink-radius-lg: 16px;
+  --gplink-radius-full: 9999px;
+
+  /* Elevation — navy-tinted, never pure black */
+  --gplink-shadow-xs: 0 1px 2px 0 rgba(11,27,61,0.06);
+  --gplink-shadow-card: 0 1px 2px 0 rgba(11,27,61,0.04), 0 2px 8px 0 rgba(11,27,61,0.06);
+  --gplink-shadow-raised: 0 4px 8px -2px rgba(11,27,61,0.08), 0 12px 24px -6px rgba(11,27,61,0.14);
+  --gplink-shadow-overlay: 0 24px 48px -12px rgba(11,27,61,0.28);
+  --gplink-shadow-cta: 0 1px 2px 0 rgba(194,65,12,0.20), 0 4px 12px -2px rgba(250,84,28,0.35);
+  --gplink-shadow-focus: 0 0 0 2px #FFFFFF, 0 0 0 4px #00308F;
+
+  /* Motion */
+  --gplink-motion-duration-fast: 120ms;
+  --gplink-motion-duration-base: 200ms;
+  --gplink-motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layers */
+  --gplink-z-base: 0;
+  --gplink-z-sticky: 20;
+  --gplink-z-dropdown: 30;
+  --gplink-z-overlay: 40;
+  --gplink-z-modal: 50;
+  --gplink-z-toast: 60;
+
+  /* Sizing */
+  --gplink-size-icon-sm: 16px;
+  --gplink-size-icon-md: 20px;
+  --gplink-size-icon-lg: 24px;
+  --gplink-size-control-sm: 36px;
+  --gplink-size-control-md: 44px; /* minimum touch target */
+  --gplink-size-control-lg: 52px;
+
+  /* Layout — breakpoints are for reference; CSS variables cannot be used in @media */
+  --gplink-container: 1200px;
+  --gplink-breakpoint-sm: 640px;
+  --gplink-breakpoint-md: 768px;
+  --gplink-breakpoint-lg: 1024px;
+  --gplink-breakpoint-xl: 1280px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --gplink-motion-duration-fast: 0ms;
+    --gplink-motion-duration-base: 0ms;
+  }
+}

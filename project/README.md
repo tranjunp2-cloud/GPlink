@@ -1,0 +1,632 @@
+# GPLink ecommerce UI mockups — entire project
+
+This project’s pages, files, and uploads as this browser tab had them at export.
+Anything left out is listed below.
+
+## Contents
+
+- `.image-slots.state.json` — what a page saved for itself, such as pictures dropped into its image slots. Your computer may hide this file.
+- `GPLink Design System.dc.html`
+- `GPLink Pharmacy v2.dc.html`
+- `GPLink Pharmacy v3.dc.html`
+- `GPLink Pharmacy v4.dc.html`
+- `GPLink Pharmacy v5.dc.html`
+- `GPLink Pharmacy v6.dc.html`
+- `GPLink Pharmacy v7.dc.html`
+- `GPLink Pharmacy v8.dc.html`
+- `GPLink User Flow.dc.html`
+- `_ds/modernist-264867d7-8962-42f9-a966-e5cee0a3c187/_ds_bundle.js`
+- `_ds/modernist-264867d7-8962-42f9-a966-e5cee0a3c187/_ds_manifest.json`
+- `_ds/modernist-264867d7-8962-42f9-a966-e5cee0a3c187/readme.md`
+- `_ds/modernist-264867d7-8962-42f9-a966-e5cee0a3c187/styles.css`
+- `assets/gplink-logo.png`
+- `assets/hero-promo-24-7.png`
+- `assets/illus/art-chronic.png`
+- `assets/illus/art-family.png`
+- `assets/illus/art-kids.png`
+- `assets/illus/art-men.png`
+- `assets/illus/art-safety.png`
+- `assets/illus/art-seasonal.png`
+- `assets/illus/art-seniors.png`
+- `assets/illus/art-women.png`
+- `assets/illus/cat-aid.png`
+- `assets/illus/cat-baby.png`
+- `assets/illus/cat-care.png`
+- `assets/illus/cat-dev.png`
+- `assets/illus/cat-lab.png`
+- `assets/illus/cat-otc.png`
+- `assets/illus/cat-rx.png`
+- `assets/illus/cat-vit.png`
+- `assets/illus/doc-1.png`
+- `assets/illus/doc-2.png`
+- `assets/illus/doc-3.png`
+- `assets/illus/hero-main.png`
+- `assets/illus/photo.png`
+- `assets/illus/svc-dental.png`
+- `assets/illus/svc-gp.png`
+- `assets/illus/svc-lab.png`
+- `assets/illus/svc-ph.png`
+- `assets/illus/svc-physio.png`
+- `assets/illus/svc-screen.png`
+- `assets/illus/svc-tcm.png`
+- `assets/illus/svc-well.png`
+- `assets/logos/amani.png`
+- `assets/logos/cahaya.png`
+- `assets/logos/damai.png`
+- `assets/logos/gp.png`
+- `assets/logos/harmoni.png`
+- `assets/logos/medplus.png`
+- `assets/logos/mutiara.png`
+- `assets/logos/sejahtera.png`
+- `assets/logos/sentosa.png`
+- `assets/logos/wellcare.png`
+- `assets/map/sat/11/1005/1600.jpg`
+- `assets/map/sat/11/1005/1601.jpg`
+- `assets/map/sat/11/1005/1602.jpg`
+- `assets/map/sat/11/1005/1603.jpg`
+- `assets/map/sat/11/1006/1600.jpg`
+- `assets/map/sat/11/1006/1601.jpg`
+- `assets/map/sat/11/1006/1602.jpg`
+- `assets/map/sat/11/1006/1603.jpg`
+- `assets/map/sat/11/1007/1600.jpg`
+- `assets/map/sat/11/1007/1601.jpg`
+- `assets/map/sat/11/1007/1602.jpg`
+- `assets/map/sat/11/1007/1603.jpg`
+- `assets/map/sat/12/2011/3200.jpg`
+- `assets/map/sat/12/2011/3201.jpg`
+- `assets/map/sat/12/2011/3202.jpg`
+- `assets/map/sat/12/2011/3203.jpg`
+- `assets/map/sat/12/2011/3204.jpg`
+- `assets/map/sat/12/2011/3205.jpg`
+- `assets/map/sat/12/2011/3206.jpg`
+- `assets/map/sat/12/2012/3200.jpg`
+- `assets/map/sat/12/2012/3201.jpg`
+- `assets/map/sat/12/2012/3202.jpg`
+- `assets/map/sat/12/2012/3203.jpg`
+- `assets/map/sat/12/2012/3204.jpg`
+- `assets/map/sat/12/2012/3205.jpg`
+- `assets/map/sat/12/2012/3206.jpg`
+- `assets/map/sat/12/2013/3200.jpg`
+- `assets/map/sat/12/2013/3201.jpg`
+- `assets/map/sat/12/2013/3202.jpg`
+- `assets/map/sat/12/2013/3203.jpg`
+- `assets/map/sat/12/2013/3204.jpg`
+- `assets/map/sat/12/2013/3205.jpg`
+- `assets/map/sat/12/2013/3206.jpg`
+- `assets/map/sat/12/2014/3200.jpg`
+- `assets/map/sat/12/2014/3201.jpg`
+- `assets/map/sat/12/2014/3202.jpg`
+- `assets/map/sat/12/2014/3203.jpg`
+- `assets/map/sat/12/2014/3204.jpg`
+- `assets/map/sat/12/2014/3205.jpg`
+- `assets/map/sat/12/2014/3206.jpg`
+- `assets/map/street/11/1005/1600.jpg`
+- `assets/map/street/11/1005/1601.jpg`
+- `assets/map/street/11/1005/1602.jpg`
+- `assets/map/street/11/1005/1603.jpg`
+- `assets/map/street/11/1006/1600.jpg`
+- `assets/map/street/11/1006/1601.jpg`
+- `assets/map/street/11/1006/1602.jpg`
+- `assets/map/street/11/1006/1603.jpg`
+- `assets/map/street/11/1007/1600.jpg`
+- `assets/map/street/11/1007/1601.jpg`
+- `assets/map/street/11/1007/1602.jpg`
+- `assets/map/street/11/1007/1603.jpg`
+- `assets/map/street/12/2011/3200.jpg`
+- `assets/map/street/12/2011/3201.jpg`
+- `assets/map/street/12/2011/3202.jpg`
+- `assets/map/street/12/2011/3203.jpg`
+- `assets/map/street/12/2011/3204.jpg`
+- `assets/map/street/12/2011/3205.jpg`
+- `assets/map/street/12/2011/3206.jpg`
+- `assets/map/street/12/2012/3200.jpg`
+- `assets/map/street/12/2012/3201.jpg`
+- `assets/map/street/12/2012/3202.jpg`
+- `assets/map/street/12/2012/3203.jpg`
+- `assets/map/street/12/2012/3204.jpg`
+- `assets/map/street/12/2012/3205.jpg`
+- `assets/map/street/12/2012/3206.jpg`
+- `assets/map/street/12/2013/3200.jpg`
+- `assets/map/street/12/2013/3201.jpg`
+- `assets/map/street/12/2013/3202.jpg`
+- `assets/map/street/12/2013/3203.jpg`
+- `assets/map/street/12/2013/3204.jpg`
+- `assets/map/street/12/2013/3205.jpg`
+- `assets/map/street/12/2013/3206.jpg`
+- `assets/map/street/12/2014/3200.jpg`
+- `assets/map/street/12/2014/3201.jpg`
+- `assets/map/street/12/2014/3202.jpg`
+- `assets/map/street/12/2014/3203.jpg`
+- `assets/map/street/12/2014/3204.jpg`
+- `assets/map/street/12/2014/3205.jpg`
+- `assets/map/street/12/2014/3206.jpg`
+- `assets/map/street/13/4022/6400.jpg`
+- `assets/map/street/13/4022/6401.jpg`
+- `assets/map/street/13/4022/6402.jpg`
+- `assets/map/street/13/4022/6403.jpg`
+- `assets/map/street/13/4022/6404.jpg`
+- `assets/map/street/13/4022/6405.jpg`
+- `assets/map/street/13/4022/6406.jpg`
+- `assets/map/street/13/4022/6407.jpg`
+- `assets/map/street/13/4022/6408.jpg`
+- `assets/map/street/13/4022/6409.jpg`
+- `assets/map/street/13/4022/6410.jpg`
+- `assets/map/street/13/4022/6411.jpg`
+- `assets/map/street/13/4022/6412.jpg`
+- `assets/map/street/13/4023/6400.jpg`
+- `assets/map/street/13/4023/6401.jpg`
+- `assets/map/street/13/4023/6402.jpg`
+- `assets/map/street/13/4023/6403.jpg`
+- `assets/map/street/13/4023/6404.jpg`
+- `assets/map/street/13/4023/6405.jpg`
+- `assets/map/street/13/4023/6406.jpg`
+- `assets/map/street/13/4023/6407.jpg`
+- `assets/map/street/13/4023/6408.jpg`
+- `assets/map/street/13/4023/6409.jpg`
+- `assets/map/street/13/4023/6410.jpg`
+- `assets/map/street/13/4023/6411.jpg`
+- `assets/map/street/13/4023/6412.jpg`
+- `assets/map/street/13/4024/6400.jpg`
+- `assets/map/street/13/4024/6401.jpg`
+- `assets/map/street/13/4024/6402.jpg`
+- `assets/map/street/13/4024/6403.jpg`
+- `assets/map/street/13/4024/6404.jpg`
+- `assets/map/street/13/4024/6405.jpg`
+- `assets/map/street/13/4024/6406.jpg`
+- `assets/map/street/13/4024/6407.jpg`
+- `assets/map/street/13/4024/6408.jpg`
+- `assets/map/street/13/4024/6409.jpg`
+- `assets/map/street/13/4024/6410.jpg`
+- `assets/map/street/13/4024/6411.jpg`
+- `assets/map/street/13/4024/6412.jpg`
+- `assets/map/street/13/4025/6400.jpg`
+- `assets/map/street/13/4025/6401.jpg`
+- `assets/map/street/13/4025/6402.jpg`
+- `assets/map/street/13/4025/6403.jpg`
+- `assets/map/street/13/4025/6404.jpg`
+- `assets/map/street/13/4025/6405.jpg`
+- `assets/map/street/13/4025/6406.jpg`
+- `assets/map/street/13/4025/6407.jpg`
+- `assets/map/street/13/4025/6408.jpg`
+- `assets/map/street/13/4025/6409.jpg`
+- `assets/map/street/13/4025/6410.jpg`
+- `assets/map/street/13/4025/6411.jpg`
+- `assets/map/street/13/4025/6412.jpg`
+- `assets/map/street/13/4026/6400.jpg`
+- `assets/map/street/13/4026/6401.jpg`
+- `assets/map/street/13/4026/6402.jpg`
+- `assets/map/street/13/4026/6403.jpg`
+- `assets/map/street/13/4026/6404.jpg`
+- `assets/map/street/13/4026/6405.jpg`
+- `assets/map/street/13/4026/6406.jpg`
+- `assets/map/street/13/4026/6407.jpg`
+- `assets/map/street/13/4026/6408.jpg`
+- `assets/map/street/13/4026/6409.jpg`
+- `assets/map/street/13/4026/6410.jpg`
+- `assets/map/street/13/4026/6411.jpg`
+- `assets/map/street/13/4026/6412.jpg`
+- `assets/map/street/13/4027/6400.jpg`
+- `assets/map/street/13/4027/6401.jpg`
+- `assets/map/street/13/4027/6402.jpg`
+- `assets/map/street/13/4027/6403.jpg`
+- `assets/map/street/13/4027/6404.jpg`
+- `assets/map/street/13/4027/6405.jpg`
+- `assets/map/street/13/4027/6406.jpg`
+- `assets/map/street/13/4027/6407.jpg`
+- `assets/map/street/13/4027/6408.jpg`
+- `assets/map/street/13/4027/6409.jpg`
+- `assets/map/street/13/4027/6410.jpg`
+- `assets/map/street/13/4027/6411.jpg`
+- `assets/map/street/13/4027/6412.jpg`
+- `assets/packs/acne-gel.png`
+- `assets/packs/amlodipine.png`
+- `assets/packs/amoxicillin.png`
+- `assets/packs/antacid.png`
+- `assets/packs/anti-dandruff.png`
+- `assets/packs/antigen-test.png`
+- `assets/packs/antiseptic.png`
+- `assets/packs/atorva.png`
+- `assets/packs/azithro.png`
+- `assets/packs/baby-para.png`
+- `assets/packs/baby-wash.png`
+- `assets/packs/baby-wipes.png`
+- `assets/packs/bp.png`
+- `assets/packs/burn-gel.png`
+- `assets/packs/calcium.png`
+- `assets/packs/cetirizine.png`
+- `assets/packs/charcoal.png`
+- `assets/packs/chlorphen.png`
+- `assets/packs/cold-pack.png`
+- `assets/packs/collagen.png`
+- `assets/packs/cough-dm.png`
+- `assets/packs/crepe.png`
+- `assets/packs/diaper-s.png`
+- `assets/packs/diclo-gel.png`
+- `assets/packs/ear-thermo.png`
+- `assets/packs/eye-drop.png`
+- `assets/packs/gauze.png`
+- `assets/packs/glucometer.png`
+- `assets/packs/glucosamine.png`
+- `assets/packs/gripe-water.png`
+- `assets/packs/ibuprofen.png`
+- `assets/packs/iron.png`
+- `assets/packs/kids-multi.png`
+- `assets/packs/lip-balm.png`
+- `assets/packs/loperamide.png`
+- `assets/packs/lorat.png`
+- `assets/packs/losartan.png`
+- `assets/packs/lozenge.png`
+- `assets/packs/masks.png`
+- `assets/packs/medicated-oil.png`
+- `assets/packs/menthol-rub.png`
+- `assets/packs/metformin.png`
+- `assets/packs/moist.png`
+- `assets/packs/mouthwash.png`
+- `assets/packs/multi.png`
+- `assets/packs/nappy.png`
+- `assets/packs/naproxen.png`
+- `assets/packs/nasal-oxy.png`
+- `assets/packs/nebulizer.png`
+- `assets/packs/nipple-cream.png`
+- `assets/packs/omega3.png`
+- `assets/packs/omepra.png`
+- `assets/packs/ors.png`
+- `assets/packs/oximeter.png`
+- `assets/packs/paper-tape.png`
+- `assets/packs/para-caf.png`
+- `assets/packs/para-syr.png`
+- `assets/packs/paracetamol.png`
+- `assets/packs/plasters.png`
+- `assets/packs/povidone.png`
+- `assets/packs/preg-test.png`
+- `assets/packs/probiotic.png`
+- `assets/packs/salbutamol.png`
+- `assets/packs/saline.png`
+- `assets/packs/sanitiser.png`
+- `assets/packs/simethi.png`
+- `assets/packs/sunscreen.png`
+- `assets/packs/test-strips.png`
+- `assets/packs/thermo.png`
+- `assets/packs/vitb.png`
+- `assets/packs/vitc.png`
+- `assets/packs/vitd3.png`
+- `assets/packs/zinc.png`
+- `assets/qr-sample.svg`
+- `assets/real/art/11353054.jpg`
+- `assets/real/art/11363786.jpg`
+- `assets/real/art/14979733.jpg`
+- `assets/real/art/15307047.jpg`
+- `assets/real/art/17087160.jpg`
+- `assets/real/art/2382223.jpg`
+- `assets/real/art/3961224.jpg`
+- `assets/real/art/5094115.jpg`
+- `assets/real/art/5907626.jpg`
+- `assets/real/art/6603397.jpg`
+- `assets/real/art/6865169.jpg`
+- `assets/real/art/7208637.jpg`
+- `assets/real/art/9902269.jpg`
+- `assets/real/doc/14438785.jpg`
+- `assets/real/doc/14438788.jpg`
+- `assets/real/fev/11-1-e1729132483890.jpg`
+- `assets/real/fev/Frame-2147236415.png`
+- `assets/real/hero-img/5910953.jpg`
+- `assets/real/hero/5910953.jpg`
+- `assets/real/hero/6129242.jpg`
+- `assets/real/pk/antacid-0.jpg`
+- `assets/real/pk/anti-dandruff-0.jpg`
+- `assets/real/pk/antigen-test-0.jpg`
+- `assets/real/pk/antiseptic-0.jpg`
+- `assets/real/pk/baby-para-0.jpg`
+- `assets/real/pk/bp-0.jpg`
+- `assets/real/pk/burn-gel-0.jpg`
+- `assets/real/pk/charcoal-0.jpg`
+- `assets/real/pk/cold-pack-0.jpg`
+- `assets/real/pk/collagen-0.jpg`
+- `assets/real/pk/cough-dm-0.jpg`
+- `assets/real/pk/crepe-0.jpg`
+- `assets/real/pk/diaper-s-0.jpg`
+- `assets/real/pk/ear-thermo-0.jpg`
+- `assets/real/pk/eye-drop-0.jpg`
+- `assets/real/pk/gauze-0.jpg`
+- `assets/real/pk/glucometer-0.jpg`
+- `assets/real/pk/gripe-water-0.jpg`
+- `assets/real/pk/iron-0.jpg`
+- `assets/real/pk/kids-multi-0.jpg`
+- `assets/real/pk/lip-balm-0.jpg`
+- `assets/real/pk/lozenge-0.jpg`
+- `assets/real/pk/masks-0.jpg`
+- `assets/real/pk/medicated-oil-0.jpg`
+- `assets/real/pk/menthol-rub-0.jpg`
+- `assets/real/pk/mouthwash-0.jpg`
+- `assets/real/pk/multi-0.jpg`
+- `assets/real/pk/nappy-0.jpg`
+- `assets/real/pk/nasal-oxy-0.jpg`
+- `assets/real/pk/nebulizer-0.jpg`
+- `assets/real/pk/nebulizer-1.jpg`
+- `assets/real/pk/nebulizer-2.jpg`
+- `assets/real/pk/nipple-cream-0.jpg`
+- `assets/real/pk/omega3-0.jpg`
+- `assets/real/pk/ors-0.jpg`
+- `assets/real/pk/oximeter-0.jpg`
+- `assets/real/pk/paper-tape-0.jpg`
+- `assets/real/pk/para-caf-0.jpg`
+- `assets/real/pk/para-syr-0.jpg`
+- `assets/real/pk/paracetamol-0.jpg`
+- `assets/real/pk/plasters-0.jpg`
+- `assets/real/pk/plasters-1.jpg`
+- `assets/real/pk/povidone-0.jpg`
+- `assets/real/pk/povidone-1.jpg`
+- `assets/real/pk/preg-test-0.jpg`
+- `assets/real/pk/probiotic-0.jpg`
+- `assets/real/pk/saline-0.jpg`
+- `assets/real/pk/sanitiser-0.jpg`
+- `assets/real/pk/simethi-0.jpg`
+- `assets/real/pk/sunscreen-0.jpg`
+- `assets/real/pk/thermo-0.jpg`
+- `assets/real/pk/vitb-0.jpg`
+- `assets/real/pk/vitd3-0.jpg`
+- `assets/real/pk/zinc-0.jpg`
+- `assets/real/px/1001914.jpg`
+- `assets/real/px/1092730.jpg`
+- `assets/real/px/11137526.jpg`
+- `assets/real/px/163944.jpg`
+- `assets/real/px/1912868.jpg`
+- `assets/real/px/208512.jpg`
+- `assets/real/px/265987.jpg`
+- `assets/real/px/3270224.jpg`
+- `assets/real/px/360622.jpg`
+- `assets/real/px/3683041.jpg`
+- `assets/real/px/3683044.jpg`
+- `assets/real/px/3683045.jpg`
+- `assets/real/px/3683046.jpg`
+- `assets/real/px/3683047.jpg`
+- `assets/real/px/3683048.jpg`
+- `assets/real/px/3683049.jpg`
+- `assets/real/px/3683051.jpg`
+- `assets/real/px/3683052.jpg`
+- `assets/real/px/3683057.jpg`
+- `assets/real/px/3683074.jpg`
+- `assets/real/px/3762879.jpg`
+- `assets/real/px/3786126.jpg`
+- `assets/real/px/3786157.jpg`
+- `assets/real/px/3873193.jpg`
+- `assets/real/px/3962328.jpg`
+- `assets/real/px/4021808.jpg`
+- `assets/real/px/4167541.jpg`
+- `assets/real/px/4210373.jpg`
+- `assets/real/px/4210610.jpg`
+- `assets/real/px/5207339.jpg`
+- `assets/real/px/5214959.jpg`
+- `assets/real/px/5722878.jpg`
+- `assets/real/px/5722880.jpg`
+- `assets/real/px/5858740.jpg`
+- `assets/real/px/593451.jpg`
+- `assets/real/px/6129241.jpg`
+- `assets/real/px/6129244.jpg`
+- `assets/real/px/6621462.jpg`
+- `assets/real/px/6823562.jpg`
+- `assets/real/px/6941883.jpg`
+- `assets/real/px/7615574.jpg`
+- `assets/real/px/7659564.jpg`
+- `assets/real/px/7722670.jpg`
+- `assets/real/px/7722672.jpg`
+- `assets/real/px/7722673.jpg`
+- `assets/real/px/7722674.jpg`
+- `assets/real/px/7722675.jpg`
+- `assets/real/px/7722677.jpg`
+- `assets/real/px/954585.jpg`
+- `assets/real/svc/1350560.jpg`
+- `assets/real/svc/1638280.jpg`
+- `assets/real/svc/1640777.jpg`
+- `assets/real/svc/3822622.jpg`
+- `assets/real/svc/3845625.jpg`
+- `assets/real/svc/3881449.jpg`
+- `assets/real/svc/4021808.jpg`
+- `assets/real/svc/4210610.jpg`
+- `assets/real/svc/4269694.jpg`
+- `assets/real/svc/4506105.jpg`
+- `assets/real/svc/5214959.jpg`
+- `assets/real/svc/5793904.jpg`
+- `assets/real/svc/5910953.jpg`
+- `assets/real/svc/6129240.jpg`
+- `assets/real/svc/6129242.jpg`
+- `assets/real/svc/6941883.jpg`
+- `assets/real/svc/7659564.jpg`
+- `assets/real/svc/8313427.jpg`
+- `assets/stores/p1.jpg`
+- `assets/stores/p10.jpg`
+- `assets/stores/p11.jpg`
+- `assets/stores/p12.jpg`
+- `assets/stores/p2.jpg`
+- `assets/stores/p3.jpg`
+- `assets/stores/p4.jpg`
+- `assets/stores/p5.jpg`
+- `assets/stores/p6.jpg`
+- `assets/stores/p7.jpg`
+- `assets/stores/p8.jpg`
+- `assets/stores/p9.jpg`
+- `gplink-ds/README.md`
+- `gplink-ds/components/Button.jsx`
+- `gplink-ds/components/OrderTrackingCard.jsx`
+- `gplink-ds/components/ProductCard.jsx`
+- `gplink-ds/tailwind.config.js`
+- `gplink-ds/tokens.css`
+- `gplink-ds/tokens.json`
+- `image-slot.js`
+- `map.html`
+- `screens/01-uf-check.jpg`
+- `screens/01-v3-check.jpg`
+- `screens/01-v3-check2.jpg`
+- `screens/01-v3-check3.jpg`
+- `screens/02-uf-check.jpg`
+- `screens/02-v3-check.jpg`
+- `screens/02-v3-check2.jpg`
+- `screens/02-v3-check3.jpg`
+- `screens/03-uf-check.jpg`
+- `screens/03-v3-check.jpg`
+- `screens/03-v3-check2.jpg`
+- `screens/03-v3-check3.jpg`
+- `screens/04-v3-check.jpg`
+- `screens/04-v3-check2.jpg`
+- `screens/04-v3-check3.jpg`
+- `screens/hero-fev3r.jpg`
+- `screenshots/01-home-audit.jpg`
+- `screenshots/01-v5-check.jpg`
+- `screenshots/01-v5-low.jpg`
+- `screenshots/01-v5-mid.jpg`
+- `screenshots/01-v6-tracking.jpg`
+- `screenshots/02-home-audit.jpg`
+- `screenshots/02-v5-check.jpg`
+- `screenshots/02-v5-low.jpg`
+- `screenshots/02-v5-mid.jpg`
+- `screenshots/02-v6-tracking.jpg`
+- `screenshots/03-home-audit.jpg`
+- `screenshots/03-v5-check.jpg`
+- `screenshots/04-home-audit.jpg`
+- `screenshots/04-v5-check.jpg`
+- `screenshots/flu-candidates.jpg`
+- `screenshots/flu-wide.jpg`
+- `screenshots/v4-probe.jpg`
+- `support.js`
+- `uploads/Screenshot 2026-10-30 at 14.01.47.png`
+- `uploads/Screenshot 2026-10-30 at 16.11.07.png`
+- `uploads/Screenshot 2026-11-01 at 09.04.57.png`
+- `uploads/Screenshot 2026-11-01 at 09.14.54.png`
+- `uploads/Screenshot 2026-11-01 at 09.21.49.png`
+- `uploads/Screenshot 2026-11-01 at 09.27.04.png`
+- `uploads/Screenshot 2026-11-01 at 09.30.35.png`
+- `uploads/Screenshot 2026-11-01 at 09.31.32.png`
+- `uploads/Screenshot 2026-11-01 at 09.34.41.png`
+- `uploads/Screenshot 2026-11-01 at 09.42.32.png`
+- `uploads/Screenshot 2026-11-01 at 09.44.11.png`
+- `uploads/Screenshot 2026-11-01 at 09.46.12.png`
+- `uploads/Screenshot 2026-11-01 at 09.48.07.png`
+- `uploads/Screenshot 2026-11-01 at 09.48.17.png`
+- `uploads/Screenshot 2026-11-01 at 09.48.28.png`
+- `uploads/Screenshot 2026-11-01 at 10.46.42.png`
+- `uploads/Screenshot 2026-11-01 at 10.56.47.png`
+- `uploads/Screenshot 2026-11-01 at 10.59.41.png`
+- `uploads/Screenshot 2026-11-01 at 11.03.00.png`
+- `uploads/Screenshot 2026-11-01 at 11.06.52.png`
+- `uploads/Screenshot 2026-11-01 at 11.15.23.png`
+- `uploads/Screenshot 2026-11-01 at 11.22.56.png`
+- `uploads/Screenshot 2026-11-02 at 11.19.06.png`
+- `uploads/Screenshot 2026-11-02 at 11.19.29.png`
+- `uploads/Screenshot 2026-11-02 at 11.33.26.png`
+- `uploads/Screenshot 2026-11-02 at 11.36.16.png`
+- `uploads/Screenshot 2026-11-02 at 14.45.34.png`
+- `uploads/Screenshot 2026-11-02 at 15.12.18.png`
+- `uploads/Screenshot 2026-11-02 at 15.12.33.png`
+- `uploads/Screenshot 2026-11-02 at 15.12.42.png`
+- `uploads/Screenshot 2026-11-02 at 15.12.50.png`
+- `uploads/Screenshot 2026-11-02 at 16.09.58.png`
+- `uploads/Screenshot 2026-11-02 at 16.10.23.png`
+- `uploads/Screenshot 2026-11-02 at 16.47.52.png`
+- `uploads/Screenshot 2026-11-02 at 16.53.20.png`
+- `uploads/Screenshot 2026-11-02 at 16.56.09.png`
+- `uploads/Screenshot 2026-11-02 at 16.59.06.png`
+- `uploads/Screenshot 2026-11-02 at 17.13.55.png`
+- `uploads/Screenshot 2026-11-02 at 17.22.10.png`
+- `uploads/Screenshot 2026-11-02 at 17.33.50.png`
+- `uploads/Screenshot 2026-11-02 at 17.38.39.png`
+- `uploads/Screenshot 2026-11-02 at 17.47.20.png`
+- `uploads/Screenshot 2026-11-02 at 17.54.05.png`
+- `uploads/Screenshot 2026-11-02 at 17.56.20.png`
+- `uploads/Screenshot 2026-11-02 at 18.07.50.png`
+- `uploads/Screenshot 2026-11-02 at 18.08.57.png`
+- `uploads/Screenshot 2026-11-02 at 18.09.57.png`
+- `uploads/Screenshot 2026-11-02 at 18.10.07.png`
+- `uploads/Screenshot 2026-11-03 at 11.30.37.png`
+- `uploads/Screenshot 2026-11-03 at 11.49.39.png`
+- `uploads/Screenshot 2026-11-03 at 11.54.54.png`
+- `uploads/Screenshot 2026-11-03 at 13.44.49.png`
+- `uploads/Screenshot 2026-11-03 at 13.45.58.png`
+- `uploads/Screenshot 2026-11-03 at 13.47.06.png`
+- `uploads/Screenshot 2026-11-03 at 13.52.50.png`
+- `uploads/Screenshot 2026-11-03 at 14.00.14.png`
+- `uploads/Screenshot 2026-11-03 at 14.01.43.png`
+- `uploads/Screenshot 2026-11-03 at 14.02.12.png`
+- `uploads/Screenshot 2026-11-03 at 14.18.16.png`
+- `uploads/Screenshot 2026-11-03 at 14.20.45.png`
+- `uploads/Screenshot 2026-11-03 at 14.21.56.png`
+- `uploads/Screenshot 2026-11-03 at 14.22.26.png`
+- `uploads/Screenshot 2026-11-03 at 14.22.48.png`
+- `uploads/Screenshot 2026-11-03 at 14.24.10.png`
+- `uploads/Screenshot 2026-11-03 at 14.41.55.png`
+- `uploads/Screenshot 2026-11-03 at 14.50.07.png`
+- `uploads/Screenshot 2026-11-03 at 14.54.35.png`
+- `uploads/Screenshot 2026-11-03 at 14.57.21.png`
+- `uploads/Screenshot 2026-11-03 at 15.15.15.png`
+- `uploads/Screenshot 2026-11-03 at 15.20.58.png`
+- `uploads/Screenshot 2026-11-03 at 15.23.44.png`
+- `uploads/Screenshot 2026-11-03 at 15.24.22.png`
+- `uploads/Screenshot 2026-11-03 at 15.29.17.png`
+- `uploads/Screenshot 2026-11-03 at 15.56.19.png`
+- `uploads/Screenshot 2026-11-03 at 16.04.02.png`
+- `uploads/Screenshot 2026-11-03 at 16.33.07.png`
+- `uploads/Screenshot 2026-11-03 at 16.37.22.png`
+- `uploads/Screenshot 2026-11-03 at 16.39.26.png`
+- `uploads/Screenshot 2026-11-03 at 16.45.47.png`
+- `uploads/Screenshot 2026-11-03 at 17.33.36.png`
+- `uploads/Screenshot 2026-11-03 at 17.34.00.png`
+- `uploads/Screenshot 2026-11-03 at 17.44.12.png`
+- `uploads/Screenshot 2026-11-03 at 17.54.42.png`
+- `uploads/Screenshot 2026-11-04 at 09.52.33.png`
+- `uploads/Screenshot 2026-11-04 at 09.53.06.png`
+- `uploads/Screenshot 2026-11-04 at 10.05.56.png`
+- `uploads/Screenshot 2026-11-04 at 10.20.49.png`
+- `uploads/Screenshot 2026-11-04 at 10.27.28.png`
+- `uploads/Screenshot 2026-11-04 at 10.56.49.png`
+- `uploads/Screenshot 2026-11-04 at 11.08.08.png`
+- `uploads/Screenshot 2026-11-04 at 11.30.47.png`
+- `uploads/Screenshot 2026-11-04 at 11.48.50.png`
+- `uploads/Screenshot 2026-11-04 at 11.49.29.png`
+- `uploads/Screenshot 2026-11-04 at 13.30.22.png`
+- `uploads/Screenshot 2026-11-04 at 14.05.29.png`
+- `uploads/Screenshot 2026-11-04 at 14.06.16.png`
+- `uploads/Screenshot 2026-11-04 at 14.08.40.png`
+- `uploads/Screenshot 2026-11-04 at 14.09.37.png`
+- `uploads/Screenshot 2026-11-04 at 14.34.23.png`
+- `uploads/Screenshot 2026-11-04 at 15.45.40.png`
+- `uploads/Screenshot 2026-11-04 at 15.47.36.png`
+- `uploads/Screenshot 2026-11-04 at 16.17.27.png`
+- `uploads/Screenshot 2026-11-04 at 16.53.33.png`
+- `uploads/Screenshot 2026-11-04 at 17.08.29.png`
+- `uploads/Screenshot 2026-11-04 at 17.12.36.png`
+- `uploads/Screenshot 2026-11-04 at 17.20.44.png`
+- `uploads/Screenshot 2026-11-05 at 11.20.23.png`
+- `uploads/Screenshot 2026-11-05 at 11.22.29.png`
+- `uploads/Screenshot 2026-11-05 at 11.24.00.png`
+- `uploads/Screenshot 2026-11-05 at 11.51.58.png`
+- `uploads/Screenshot 2026-11-05 at 11.55.01.png`
+- `uploads/Screenshot 2026-11-05 at 13.20.47.png`
+- `uploads/Screenshot 2026-11-05 at 13.34.58.png`
+- `uploads/Screenshot 2026-11-05 at 13.37.44.png`
+- `uploads/Screenshot 2026-11-05 at 13.54.51.png`
+- `uploads/Screenshot 2026-11-05 at 13.58.54.png`
+- `uploads/Screenshot 2026-11-05 at 14.03.32.png`
+- `uploads/Screenshot 2026-11-05 at 14.19.40.png`
+- `uploads/Screenshot 2026-11-05 at 14.23.56.png`
+- `uploads/Screenshot 2026-11-05 at 14.27.27.png`
+- `uploads/Screenshot 2026-11-05 at 14.30.25.png`
+- `uploads/Screenshot 2026-11-05 at 14.31.49.png`
+- `uploads/Screenshot 2026-11-05 at 14.54.40.png`
+- `uploads/Screenshot 2026-11-05 at 17.27.09.png`
+- `uploads/Screenshot 2026-11-05 at 22.20.19.png`
+- `uploads/Screenshot 2026-11-06 at 09.48.05.png`
+- `uploads/Screenshot 2026-11-09 at 13.53.46.png`
+- `uploads/Screenshot 2026-11-09 at 13.53.56.png`
+- `uploads/Screenshot 2026-11-09 at 14.01.18.png`
+- `uploads/brand_assets-1793341910030-39bg.jpeg`
+- `uploads/pasted-1793784161741-0.png`
+- `vendor/leaflet/leaflet.css`
+- `vendor/leaflet/leaflet.js`
+
+## Viewing
+
+To view a page, start a local web server in this folder (for example `python3 -m http.server`), then open a page through it. These are the project’s own files, so a page that relies on the editor may not run from a folder.
+
+## Left out of this export
+
+This export leaves out files the editor keeps for its own use. It also leaves out hidden files
+(files whose names start with a dot), except the ones a page saves for itself.
